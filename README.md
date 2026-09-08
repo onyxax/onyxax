@@ -50,6 +50,6 @@ Experienced Backend Engineer and Software Architect focused on building high-per
 
 ### GitHub Metrics
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=onyxax&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=5865F2&icon_color=5865F2&text_color=C9D1D9" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=onyxax&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=5865F2&text_color=C9D1D9" alt="Top Languages" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=onyxax&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=5865F2&icon_color=5865F2&text_color=C9D1D9" alt="GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=onyxax&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=5865F2&text_color=C9D1D9" alt="Top Languages" width="48%" />
 </p>
