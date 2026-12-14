@@ -2,7 +2,7 @@
 
 Welcome to my corner of GitHub. I like turning small ideas into little programs I can actually use.
 
-Things I have made here include Hydra Steam Tools, Discord bots, and simple web tools for images, QR codes, and icons.
+Things I have made here include Hydra Steam Tools, Discord bots, and simple web tools for images and QR codes.
 
 I usually work with Rust, TypeScript, and JavaScript.
 
