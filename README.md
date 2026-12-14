@@ -13,5 +13,13 @@ Thanks for stopping by.
 ### GitHub Metrics
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=onyxax&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=5865F2&icon_color=5865F2&text_color=C9D1D9" alt="Onyxax GitHub stats" width="480" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/onyxax/onyxax/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/onyxax/onyxax/output/github-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/onyxax/onyxax/output/github-snake.svg" width="700" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=onyxax&color=5865F2&style=flat-square" alt="Profile views" />
 </p>
