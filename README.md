@@ -1,8 +1,10 @@
 # Hi, I'm Onyxax
 
-Hobbyist developer building tools in my free time.
+Welcome to my corner of GitHub. I like turning small ideas into little programs I can actually use.
 
-I make Hydra Steam Tools, Discord bots, and small web tools with Rust, TypeScript & JavaScript. Mostly stuff I wished already existed.
+Things I have made here include Hydra Steam Tools, Discord bots, and simple web tools for images, QR codes, and icons.
+
+I usually work with Rust, TypeScript, and JavaScript.
 
 Thanks for stopping by.
 
